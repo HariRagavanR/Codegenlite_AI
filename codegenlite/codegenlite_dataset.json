@@ -1,0 +1,302 @@
+[
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Python function to reverse a string.\nAssistant:\ndef reverse_string(s):\n    return s[::-1]"
+    },
+    {
+        "text": "User: Write a Python function to check if a number is prime.\nAssistant:\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    {
+        "text": "User: Explain this Python code: def add(a,b): return a+b\nAssistant:\nThis function takes two arguments a and b and returns their sum."
+    },
+    {
+        "text": "User: Write a Python function to compute factorial.\nAssistant:\ndef factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n-1)"
+    },
+    {
+        "text": "User: Convert list to set in Python.\nAssistant:\nmy_set = set(my_list)"
+    },
+    {
+        "text": "User: Write a Java program to print Hello World.\nAssistant:\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}"
+    },
+    {
+        "text": "User: Write a Java method to add two numbers.\nAssistant:\npublic int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+        "text": "User: Explain this Java code: int x = 10;\nAssistant:\nThis declares an integer variable x and assigns it the value 10."
+    },
+    {
+        "text": "User: Write a Java program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    System.out.println(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a Java program to print Hello World.\nAssistant:\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}"
+    },
+    {
+        "text": "User: Write a Java method to add two numbers.\nAssistant:\npublic int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+        "text": "User: Explain this Java code: int x = 10;\nAssistant:\nThis declares an integer variable x and assigns it the value 10."
+    },
+    {
+        "text": "User: Write a Java program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    System.out.println(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a Java program to print Hello World.\nAssistant:\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}"
+    },
+    {
+        "text": "User: Write a Java method to add two numbers.\nAssistant:\npublic int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+        "text": "User: Explain this Java code: int x = 10;\nAssistant:\nThis declares an integer variable x and assigns it the value 10."
+    },
+    {
+        "text": "User: Write a Java program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    System.out.println(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a Java program to print Hello World.\nAssistant:\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}"
+    },
+    {
+        "text": "User: Write a Java method to add two numbers.\nAssistant:\npublic int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+        "text": "User: Explain this Java code: int x = 10;\nAssistant:\nThis declares an integer variable x and assigns it the value 10."
+    },
+    {
+        "text": "User: Write a Java program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    System.out.println(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a Java program to print Hello World.\nAssistant:\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}"
+    },
+    {
+        "text": "User: Write a Java method to add two numbers.\nAssistant:\npublic int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+        "text": "User: Explain this Java code: int x = 10;\nAssistant:\nThis declares an integer variable x and assigns it the value 10."
+    },
+    {
+        "text": "User: Write a Java program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    System.out.println(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a C program to print Hello World.\nAssistant:\n#include <stdio.h>\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}"
+    },
+    {
+        "text": "User: Write a C function to calculate factorial.\nAssistant:\nint factorial(int n) {\n    if(n == 0) return 1;\n    return n * factorial(n-1);\n}"
+    },
+    {
+        "text": "User: Explain this C code: int a = 5;\nAssistant:\nThis declares an integer variable a and assigns the value 5."
+    },
+    {
+        "text": "User: Write a C program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    printf(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a C program to print Hello World.\nAssistant:\n#include <stdio.h>\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}"
+    },
+    {
+        "text": "User: Write a C function to calculate factorial.\nAssistant:\nint factorial(int n) {\n    if(n == 0) return 1;\n    return n * factorial(n-1);\n}"
+    },
+    {
+        "text": "User: Explain this C code: int a = 5;\nAssistant:\nThis declares an integer variable a and assigns the value 5."
+    },
+    {
+        "text": "User: Write a C program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    printf(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a C program to print Hello World.\nAssistant:\n#include <stdio.h>\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}"
+    },
+    {
+        "text": "User: Write a C function to calculate factorial.\nAssistant:\nint factorial(int n) {\n    if(n == 0) return 1;\n    return n * factorial(n-1);\n}"
+    },
+    {
+        "text": "User: Explain this C code: int a = 5;\nAssistant:\nThis declares an integer variable a and assigns the value 5."
+    },
+    {
+        "text": "User: Write a C program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    printf(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a C program to print Hello World.\nAssistant:\n#include <stdio.h>\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}"
+    },
+    {
+        "text": "User: Write a C function to calculate factorial.\nAssistant:\nint factorial(int n) {\n    if(n == 0) return 1;\n    return n * factorial(n-1);\n}"
+    },
+    {
+        "text": "User: Explain this C code: int a = 5;\nAssistant:\nThis declares an integer variable a and assigns the value 5."
+    },
+    {
+        "text": "User: Write a C program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    printf(\"Even\");\n}"
+    },
+    {
+        "text": "User: Write a C program to print Hello World.\nAssistant:\n#include <stdio.h>\nint main() {\n    printf(\"Hello World\");\n    return 0;\n}"
+    },
+    {
+        "text": "User: Write a C function to calculate factorial.\nAssistant:\nint factorial(int n) {\n    if(n == 0) return 1;\n    return n * factorial(n-1);\n}"
+    },
+    {
+        "text": "User: Explain this C code: int a = 5;\nAssistant:\nThis declares an integer variable a and assigns the value 5."
+    },
+    {
+        "text": "User: Write a C program to check if a number is even.\nAssistant:\nif(num % 2 == 0) {\n    printf(\"Even\");\n}"
+    }
+]
